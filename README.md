@@ -1,6 +1,6 @@
 # PicDedup for Android
 
-Native Kotlin port of the Python PicDedup application at F:/DEV/PicDedup. Finds **exact duplicate photos and videos**, lets you review every copy, and recycles only confirmed selections. **Minimum Android SDK: 28 (Android 9).** Target/compile SDK: 35.
+Native Kotlin port of the Python PicDedup application at https://github.com/reivaxy/PicDedup. Finds **exact duplicate photos and videos**, lets you review every copy, and recycles only confirmed selections. **Minimum Android SDK: 28 (Android 9).** Target/compile SDK: 35.
 
 ## Workflow
 
